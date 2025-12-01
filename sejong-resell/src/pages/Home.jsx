@@ -1,0 +1,1 @@
+export default function Home(){return(<div><h1>세종리셀마켓</h1><a href='/new'>매물 등록</a></div>)}

@@ -1,0 +1,1 @@
+export default function NewListing(){return(<div><h1>매물 등록</h1><p>여기에 폼 구현 예정</p></div>)}
